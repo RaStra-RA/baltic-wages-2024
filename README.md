@@ -1,4 +1,21 @@
 # Baltijas algas 2024
+## Vizualizācijas
+
+### Vidējās bruto algas Baltijā 2024
+![Baltic avg wages](output/baltic_avg_wages_2024.png)
+
+---
+
+### IT algas Baltijas valstīs 2024
+![Baltic IT wages](output/baltic_it_wages_2024.png)
+
+---
+
+### IT algas kā % no vidējās algas 2024
+![IT premium](output/baltic_it_premium_2024.png)
+
+---
+
 
 Projekts Python valodā par algu salīdzināšanu starp Baltijas valstīm.
 
